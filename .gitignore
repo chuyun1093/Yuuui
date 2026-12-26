@@ -1,0 +1,7 @@
+*.yuuui
+*.csv
+*.tsv
+*.xls*
+.env*
+.clasp*.json
+credentials*.json
