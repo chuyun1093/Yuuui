@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="indigoGrad" x1="20%" y1="18%" x2="65%" y2="85%">
+      <stop offset="0%" stop-color="#6E78FF"/>
+      <stop offset="100%" stop-color="#3E48E0"/>
+    </linearGradient>
+    <linearGradient id="mintGrad" x1="80%" y1="18%" x2="45%" y2="85%">
+      <stop offset="0%" stop-color="#4CF5D9"/>
+      <stop offset="100%" stop-color="#14C4AA"/>
+    </linearGradient>
+    <linearGradient id="overlapGrad" x1="35%" y1="20%" x2="65%" y2="85%">
+      <stop offset="0%" stop-color="#3BB8F5"/>
+      <stop offset="100%" stop-color="#1476CC"/>
+    </linearGradient>
+    <mask id="layer1Mask">
+      <rect width="1024" height="1024" fill="#000"/>
+      <path d="M 299.52 262.52 L 506 469 L 506 761" fill="none" stroke="#FFF" stroke-width="124" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <!-- Unified Subtle-Gradient Foreground Mark for Apple Icon Composer Liquid Glass -->
+  <path d="M 299.52 262.52 L 506 469 L 506 761" fill="none" stroke="url(#indigoGrad)" stroke-width="124" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <line x1="712.48" y1="262.52" x2="506" y2="469" stroke="url(#mintGrad)" stroke-width="124" stroke-linecap="round"/>
+    <line x1="475" y1="624" x2="675" y2="624" stroke="url(#mintGrad)" stroke-width="62" stroke-linecap="round"/>
+    <line x1="475" y1="730" x2="675" y2="730" stroke="url(#mintGrad)" stroke-width="62" stroke-linecap="round"/>
+  </g>
+  <g mask="url(#layer1Mask)">
+    <line x1="712.48" y1="262.52" x2="506" y2="469" stroke="url(#overlapGrad)" stroke-width="124" stroke-linecap="round"/>
+    <line x1="475" y1="624" x2="675" y2="624" stroke="url(#overlapGrad)" stroke-width="62" stroke-linecap="round"/>
+    <line x1="475" y1="730" x2="675" y2="730" stroke="url(#overlapGrad)" stroke-width="62" stroke-linecap="round"/>
+  </g>
+</svg>
