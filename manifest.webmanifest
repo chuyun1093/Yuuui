@@ -1,0 +1,20 @@
+{
+  "id": "/Yuuui/",
+  "name": "YPassa",
+  "short_name": "YPassa",
+  "lang": "zh-Hant",
+  "description": "YPassa 私人密碼庫入口",
+  "start_url": "./?launch=1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#091524",
+  "theme_color": "#091524",
+  "icons": [
+    {
+      "src": "./assets/brand/AppIcon-Default-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#091524">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="YPassa">
+<meta name="description" content="將 YPassa 加入 iPhone 主畫面，開啟你的私人密碼庫。">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; manifest-src 'self'; base-uri 'self'; form-action 'none'">
+<link rel="apple-touch-icon" href="./assets/brand/AppIcon-Default-1024.png?v=1">
+<link rel="icon" type="image/png" href="./assets/brand/AppIcon-Default-1024.png?v=1">
+<link rel="manifest" href="./manifest.webmanifest">
+<title>YPassa</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:calc(30px + env(safe-area-inset-top)) 22px calc(32px + env(safe-area-inset-bottom));background:#091524;color:#eef7ff;font:16px/1.7 system-ui,-apple-system,"Microsoft JhengHei",sans-serif;min-height:100svh;display:grid;place-items:center;color-scheme:dark}main{max-width:390px;width:100%;text-align:center}.icon{display:block;width:112px;height:112px;margin:0 auto 18px;border-radius:26px;box-shadow:0 12px 50px #4f5bff22}h1{font-size:38px;letter-spacing:-1px;line-height:1.3;margin:0;font-weight:650}.subtitle{color:#a7bed1;margin:10px 0 28px}.steps{list-style:none;padding:8px 18px;margin:0 0 25px;border-radius:20px;background:#122338;border:1px solid #294258;text-align:left}.steps li{display:flex;gap:14px;align-items:center;padding:15px 0}.steps li+li{border-top:1px solid #294258}.step{display:grid;place-items:center;background:#153b3b;color:#69e8d2;border-radius:10px;width:34px;height:34px;flex:none;font-weight:600}.steps svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;vertical-align:middle;margin-right:5px}a.open{display:block;padding:14px;border-radius:13px;background:#69e8d2;color:#082d24;font-weight:650;text-decoration:none;font-size:17px}.hint{font-size:13px;color:#a7bed1;margin:15px 0 0}.launching .install{display:none}.launching .subtitle{margin-bottom:22px}a:focus-visible{outline:3px solid #a9f4e4;outline-offset:5px}
+</style>
+</head>
+<body>
+<main>
+ <img class="icon" src="./assets/brand/AppIcon-Default-1024.png" alt="YPassa App 圖示" width="112" height="112">
+ <h1>YPassa</h1>
+ <p class="subtitle" id="message">你的私人密碼庫，放在主畫面。</p>
+ <div class="install">
+  <ol class="steps">
+   <li><span class="step">1</span><span>用 iPhone <strong>Safari</strong> 開啟此頁</span></li>
+   <li><span class="step">2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m-4 4 4-4 4 4M5 10H3v11h18V10h-2"/></svg>點「分享」→「加入主畫面」</span></li>
+   <li><span class="step">3</span><span>確認 <strong>YPassa</strong> 圖示，點「加入」</span></li>
+  </ol>
+ </div>
+ <a class="open" id="open" href="https://script.google.com/macros/s/AKfycbwKIbIz7iS7bFMl0-K0lC4JOQvwiA_qxZLYVVfMibOX6S2Dz9cfvfmrhhpwVga6VwG8WA/exec" rel="noreferrer">開啟私人密碼庫</a>
+ <p class="hint">圖示與名稱已設定好，無需手動選圖片。<br>私人密碼庫仍需登入你的 Google 帳號。</p>
+ <noscript><p class="hint">加入主畫面後，點「開啟私人密碼庫」繼續。</p></noscript>
+</main>
+<script>
+(()=>{
+ const standalone=navigator.standalone===true||window.matchMedia('(display-mode: standalone)').matches;
+ if(standalone){
+  document.body.classList.add('launching');
+  document.getElementById('message').textContent='正在開啟私人密碼庫…';
+  window.location.replace(document.getElementById('open').href);
+ }
+})();
+</script>
+</body></html>
